@@ -16,6 +16,7 @@ html {
   scroll-behavior: smooth;
 }
 
+
 /* ========== NAVBAR ========== */
 .navbar {
     position: sticky;
@@ -62,10 +63,10 @@ html {
 
 @media (max-width: 1024px) {
   .logo img {
-    height: 100px;
+    height: 65px;
   }
   .nav-links a {
-    font-size: 1.1rem;
+    font-size: 1.2rem;
   }
 }
 
@@ -177,7 +178,7 @@ html {
 @media (max-width: 900px) {
   .mobile-toggle {
     display: block;
-    font-size: 2rem;
+    font-size: 2.2rem;
     cursor: pointer;
   }
 
@@ -240,7 +241,7 @@ html {
 
 .hero-content p {
     font-size: 1.3rem;
-    line-height: 3rem;
+    line-height: 1.7rem;
     color: #e0e0e0;
 }
 
@@ -272,16 +273,16 @@ html {
 
 @media (max-width: 1024px) {
   .hero { height: 45vh; }
-  .hero-content h1 { font-size: 2.8rem; }
-  .hero-content p { font-size: 1.2rem; }
+  .hero .hero-content h1 { font-size: 2.8rem; }
+  .hero .hero-content p { font-size: 1.2rem; }
   .scroll-down { font-size: 1.5rem; bottom: 25px; } 
 }
 
 @media (max-width: 768px) {
   .hero { height: 40vh; }
-  .hero-content h1 { font-size: 2rem; }
-  .hero-content p { font-size: 1rem; }
-  .scroll-down { font-size: 1.2rem; bottom: 20px; } 
+  .hero .hero-content h1 { font-size: 2rem; }
+  .hero .hero-content p { font-size: 1rem; }
+  .hero .scroll-down { font-size: 1.2rem; bottom: 20px; } 
 }
 
 /* ==== About Section ==== */
@@ -360,7 +361,7 @@ html {
 
 @media (max-width: 1024px) {
   .about {
-    padding: 2rem 1rem;
+    padding: 2rem 2rem;
   }
   .about-image img {
     max-width: 450px;
@@ -370,7 +371,7 @@ html {
 @media (max-width: 768px) {
   .about-container {
     flex-direction: column;
-    text-align: center;
+    text-align: justify;
   }
   .about-text, .about-image {
     flex: 1 1 100%;
@@ -1085,12 +1086,23 @@ html {
 }
 
 @media (max-width: 1024px) {
+  .who-we-are {
+    padding: 2rem 1.5rem;
+  }
+
+  .who-we-are h1 {
+    font-size: 2.2rem;
+    text-align: center;
+  }
+
+  .who-we-are p {
+    text-align: justify;
+    font-size: 1.05rem;
+  }
+
   .staff-image img {
     width: 300px;
-    height: 400px;
-  }
-  .who-we-are {
-    padding: 2rem 2rem;
+    height: auto;
   }
 }
 
@@ -1115,7 +1127,11 @@ html {
     display: block;
   }
   .who-we-are h1 {
-    font-size: 2.2rem;
+    font-size: 1.8rem;
+  }
+
+  .who-we-are p {
+    font-size: 0.95rem;
   }
 }
 /* ========================================================================
@@ -1247,44 +1263,59 @@ html {
 }
 
 @media (max-width: 1024px) {
+  .services-hero {
+    height: 35vh;
+    padding: 2rem 1rem;
+  }
+  .services-hero .hero-content h1 {
+    font-size: 2.2rem;
+    line-height: 1.5;
+  }
+  .services-hero .hero-content p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+  }
+  .services-hero .hero-content {
+    text-align: center;
+  }
   .service-group.split, .service-group.split.reverse {
     flex-direction: column;
     align-items: center;
   }
+  .service-text{
+    max-width: 700px;
+  }
   .service-image img {
     width: 100%;
     max-width: 400px;
-  }
-  .service-hero {
-    height: 35vh;
-    padding: 2rem 1rem;
-  }
-  .service-hero .hero-content {
-    text-align: center;
+    height: auto;
   }
 }
 
 @media (max-width: 768px) {
+  .services-hero {
+    height: 35vh;
+    padding: 1rem;
+  }
+  .services-hero .hero-content h1 {
+    font-size: 1.8rem; 
+  }
+  .services-hero .hero-content p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
   .service-text p {
     text-align: justify;
   }
   .service-text h2 {
     text-align: center; 
+    font-size: 1.6rem;
+    max-width: 700px;
   }
   .service-list {
     text-align: left; 
-    padding-left: 0.8rem;  
-  }
-
-  .service-hero {
-    height: 30vh;
-    padding: 1rem;
-  }
-  .service-hero .hero-content h1 {
-    font-size: 1rem; 
-  }
-  .service-hero .hero-content p {
-    font-size: 1rem;
+    padding-left: 0.8rem; 
+    margin-top: 0.8rem; 
   }
   .service-image img {
     max-width: 300px; 
@@ -1444,9 +1475,34 @@ html {
 
 @media (max-width: 1024px) {
   .project-grid {
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+  .project-card img {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+  }
+  .projects-hero {
+    height: 35vh;
+    padding: 2rem 1rem;
+  }
+
+  .projects-hero .hero-content {
+    text-align: center;
+  }
+
+  .projects-hero .hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .projects-hero .hero-content p {
+    font-size: 1.1rem;
+    line-height: 1.5;
   }
 }
+
 
 @media (max-width: 768px) {
   .project-grid {
@@ -1455,18 +1511,19 @@ html {
   .project-card img {
     height: 150px;
   }
-  .project-hero {
-    height: 30vh;
+  .projects-hero {
+    height: 35vh;
     padding: 1rem;
   }
-  .project-hero .hero-content h1 {
-    font-size: 2rem;
+  .projects-hero .hero-content h1 {
+    font-size: 1.8rem;
   }
-  .project-hero .hero-content p {
-    text-align: justify;
-    font-size: 1rem;
+  .projects-hero .hero-content p {
+    text-align: center;
+    font-size: 0.95rem;
+    line-height: 1.5;
   }
-  .project-hero .hero-content .btn {
+  .projects-hero .hero-content .btn {
     width: 90%;
     max-width: none; 
     margin: 0 auto;  
@@ -1656,7 +1713,7 @@ html {
 @media (max-width: 1024px) {
 
   .career-hero {
-    height: 40vh;
+    height: 35vh;
     padding: 2rem 1rem;
     text-align: center;
   }
@@ -1670,7 +1727,7 @@ html {
   }
 
   .career-intro {
-    padding: 3rem 2rem;
+    padding: 2rem 2rem;
   }
 
   .career-values {
@@ -1681,15 +1738,17 @@ html {
 
   .value-card {
     padding: 1.5rem;
+    border-radius: 10px;
   }
 
   .career-form-section {
-    padding: 4rem 1.5rem;
+    padding: 2rem 1.5rem;
   }
 
   .career-form {
     padding: 2rem;
     margin: 2rem auto;
+    max-width: 800px;
   }
 
   .career-form h2 {
@@ -1707,10 +1766,13 @@ html {
     height: 35vh;
     padding: 1.5rem 1rem;
   }
+   .career-hero .hero-content h1 {
+    font-size: 1.8rem;
+  }
 
   .career-hero .hero-content p {
     font-size: 0.95rem;
-    line-height: 1.7rem;
+    line-height: 1.5;
   }
 
   .career-intro {
@@ -1765,6 +1827,7 @@ html {
 
   .career-form button {
     padding: 0.8rem;
+    width: 100%;
   }
 }
 
@@ -1815,12 +1878,6 @@ html {
 }
 
 @media (max-width: 1024px) {
-  .contact {
-    padding: 2rem 1rem;
-  }
-  .contact-grid {
-    gap: 2rem;
-  }
   .contact-hero {
     height: 35vh;
     padding: 2rem 1rem;
@@ -1831,11 +1888,30 @@ html {
   }
 
   .contact-hero .hero-content h1 {
-    font-size: 2rem;
+    font-size: 2.3rem;
+    line-height: 1.3;
   }
 
   .contact-hero .hero-content p {
     font-size: 1.1rem;
+  }
+
+  .contact {
+    padding: 2rem 1rem;
+  }
+  .contact-grid {
+    gap: 2rem;
+  }
+  .contact-info {
+    flex: 1;
+  }
+
+  .contact-form-container {
+    flex: 1;
+  }
+
+  .info-details {
+    line-height: 1.5;
   }
 }
 
@@ -1860,6 +1936,27 @@ html {
   }
   .info-details {
     text-align: left;
+  }
+  .info-item h4 {
+    font-size: 1rem;
+    margin-bottom: 0.3rem;
+  }
+
+  .info-item p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+  .contact-form input,
+  .contact-form textarea,
+  .contact-form button {
+    width: 100%;
+    font-size: 1rem;
+  }
+
+  .contact-form button {
+    padding: 0.9rem;
+    margin-top: 0.5rem;
+    display: block;
   }
 }
 
